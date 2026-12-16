@@ -1,0 +1,48 @@
+{
+    "Logo": "WLG_LoadingScreen/GUI/textures/WLG_Logo.edds",
+
+    "DefaultMainMenu": "WLG_LoadingScreen/GUI/textures/MainMenu.edds",
+    "DefaultLoadingScreens": [
+        "WLG_LoadingScreen/GUI/textures/Loading_1.edds",
+        "WLG_LoadingScreen/GUI/textures/Loading_2.edds",
+        "WLG_LoadingScreen/GUI/textures/Loading_3.edds"
+    ],
+
+    "DefaultServerId": "server1",
+
+    "Servers": [
+        {
+            "Id": "server1",
+            "Name": "WLG Server 1",
+            "Subtitle": "Chernarus PvE",
+            "Ip": "0.0.0.0",
+            "Port": 2302,
+            "QueryPort": 27016,
+            "Password": "",
+            "MainMenu": "WLG_LoadingScreen/GUI/textures/Servers/server1/MainMenu.edds",
+            "LoadingScreens": []
+        },
+        {
+            "Id": "server2",
+            "Name": "WLG Server 2",
+            "Subtitle": "Livonia",
+            "Ip": "0.0.0.0",
+            "Port": 2402,
+            "QueryPort": 27017,
+            "Password": "",
+            "MainMenu": "WLG_LoadingScreen/GUI/textures/Servers/server2/MainMenu.edds",
+            "LoadingScreens": []
+        },
+        {
+            "Id": "server3",
+            "Name": "WLG Server 3",
+            "Subtitle": "Deer Isle",
+            "Ip": "0.0.0.0",
+            "Port": 2502,
+            "QueryPort": 27018,
+            "Password": "",
+            "MainMenu": "WLG_LoadingScreen/GUI/textures/Servers/server3/MainMenu.edds",
+            "LoadingScreens": []
+        }
+    ]
+}

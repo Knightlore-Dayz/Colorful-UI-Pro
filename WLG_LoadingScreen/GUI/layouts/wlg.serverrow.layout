@@ -1,0 +1,70 @@
+ButtonWidgetClass WLGServerRow {
+ color 0 0 0 0
+ position 0 0
+ size 293 50
+ halign right_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ style Empty
+ "no focus" 0
+ {
+  ImageWidgetClass WLGServerRow_bg {
+   ignorepointer 1
+   position 0 0
+   size 1 1
+   hexactpos 1
+   vexactpos 1
+   hexactsize 0
+   vexactsize 0
+   "stretch mode" stretch_w_h
+  }
+  ImageWidgetClass WLGServerRow_bar {
+   ignorepointer 1
+   position 0 0
+   size 5 1
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 0
+   "stretch mode" stretch_w_h
+  }
+  TextWidgetClass WLGServerRow_label {
+   clipchildren 0
+   ignorepointer 1
+   position 16 4
+   size 270 26
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "WLG Server"
+   font "Colorful-UI/GUI/fonts/GB-Regular.fnt"
+   "exact text" 1
+   "exact text size" 26
+   "text halign" right
+   "text valign" center
+  }
+  TextWidgetClass WLGServerRow_sub {
+   clipchildren 0
+   ignorepointer 1
+   position 16 4
+   size 270 16
+   halign right_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "Colorful-UI/GUI/fonts/GB-Regular.fnt"
+   "exact text" 1
+   "exact text size" 15
+   "text halign" right
+   "text valign" center
+  }
+ }
+}

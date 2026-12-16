@@ -1,0 +1,15 @@
+{
+    "Departments": [{
+        "DepartmentName": "We Like Gaming",
+        "Sections": [
+            {
+                "SectionName": "WLG Loading Screen",
+                "SectionLines": ["Matt - We Like Gaming"]
+            },
+            {
+                "SectionName": "Built on Colorful UI",
+                "SectionLines": ["DayZ n' Chill (CC BY-NC 4.0)"]
+            }
+        ]
+    }]
+}

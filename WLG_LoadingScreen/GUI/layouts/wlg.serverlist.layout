@@ -1,0 +1,39 @@
+FrameWidgetClass WLGServerPanel {
+ ignorepointer 1
+ position 0 0
+ size 293 200
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ priority 5
+ {
+  TextWidgetClass WLGServerHeader {
+   clipchildren 0
+   ignorepointer 1
+   position 0 0
+   size 293 30
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "SERVERS"
+   font "Colorful-UI/GUI/fonts/GB-Regular.fnt"
+   "exact text" 1
+   "exact text size" 22
+   "text halign" right
+   "text valign" center
+  }
+  FrameWidgetClass WLGServerRows {
+   ignorepointer 1
+   position 0 34
+   size 293 160
+   halign right_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+  }
+ }
+}
